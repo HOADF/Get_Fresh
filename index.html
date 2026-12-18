@@ -4,7 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>DemoClean — чистота, которую видно</title>
-  <meta name="description" content="Профессиональный клининг квартир и офисов. Быстро. Надёжно. Чисто.">
+  <meta name="description" content="Демонстрационный лендинг клининговых услуг.">
+  <meta name="robots" content="noindex, nofollow">
   <link rel="stylesheet" href="style.css">
   <!-- font-awesome CDN для иконок (нужен интернет) -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -27,11 +28,11 @@
     <!-- Hero -->
     <section class="hero" id="home" aria-label="Главный баннер">
       <div class="hero-inner container">
-        <div class="hero-badge">Профессиональный клининг</div>
+        <div class="hero-badge">Демонстрационный проект · Клининг</div>
         <h1>Идеальная чистота без ваших усилий</h1>
         <p>Качественная уборка квартир, офисов и коммерческих помещений — быстро, безопасно и с гарантией результата.</p>
         <div class="hero-cta">
-          <a class="btn" href="#contact">Оставить заявку</a>
+          <a class="btn" href="#contact">Демо-форма</a>
           <a class="btn btn-outline" href="#services">Наши услуги</a>
         </div>
       </div>
@@ -109,17 +110,17 @@
     <section id="contact" class="contact container">
       <div class="section-title">
         <h2>Оставить заявку</h2>
-        <p>Заполните форму — мы свяжемся в течение 15 минут.</p>
+        <p>Демонстрация формы. Данные не отправляются. Не вводите реальные персональные данные.</p>
       </div>
 
       <div class="contact-grid">
-        <form class="contact-form" id="contact-form">
+        <div class="contact-form" id="contact-form" role="group" aria-label="Демонстрационная форма">
           <div class="form-row">
-            <input type="text" id="name" name="name" placeholder="Ваше имя" required>
-            <input type="tel" id="phone" name="phone" placeholder="Телефон" required>
+            <input type="text" id="name" placeholder="Условное имя" aria-label="Условное имя" autocomplete="off">
+            <input type="tel" id="phone" placeholder="Условный телефон" aria-label="Условный телефон" autocomplete="off">
           </div>
           <div class="form-row">
-            <select id="service" name="service">
+            <select id="service" aria-label="Услуга">
               <option>Уборка квартиры</option>
               <option>Уборка офиса</option>
               <option>Коммерческая уборка</option>
@@ -129,19 +130,20 @@
           </div>
 
           <div class="form-row">
-            <textarea id="message" name="message" rows="5" placeholder="Дополнительная информация (необязательно)"></textarea>
+            <textarea id="message" rows="5" aria-label="Условное сообщение" placeholder="Дополнительная информация (необязательно)"></textarea>
           </div>
 
           <div class="form-row">
-            <button type="submit" class="btn">Отправить заявку</button>
+            <button type="button" class="btn" id="demoSubmit">Проверить демоформу</button>
+            <p id="demoStatus" role="status" aria-live="polite"></p>
           </div>
-        </form>
+        </div>
 
         <div class="contact-info">
           <h3>Контакты</h3>
-          <p><i class="fa-solid fa-phone"></i> +Х (ХХХ) ХХХ-ХХ-ХХ</p>
-          <p><i class="fa-solid fa-envelope"></i> info@democlean.example</p>
-          <p><i class="fa-solid fa-map-marker-alt"></i> г. Москва, ул. Чистая, д. 15</p>
+          <p><i class="fa-solid fa-phone"></i> Телефон не указан (демо)</p>
+          <p><i class="fa-solid fa-envelope"></i> Email не указан (демо)</p>
+          <p><i class="fa-solid fa-map-marker-alt"></i> Адрес не указан (демо)</p>
         </div>
       </div>
     </section>
@@ -149,7 +151,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div>© <span id="year"></span> DemoClean — Все права защищены</div>
+      <div>© <span id="year"></span> DemoClean — демонстрационный проект</div>
       <div class="footer-note">Разработано HOADF</div>
     </div>
   </footer>

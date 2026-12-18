@@ -17,19 +17,12 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // обработка формы (локально)
-  const form = document.getElementById('contact-form');
-  if(form){
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const name = form.querySelector('#name').value.trim();
-      const phone = form.querySelector('#phone').value.trim();
-      const service = form.querySelector('#service').value;
-      // В реальном проекте — отправка на сервер через fetch/ajax.
-      alert(`Спасибо, ${name || 'Клиент'}!\nЗаявка принята.\nСервис: ${service}\nМы свяжемся по номеру: ${phone}`);
-      form.reset();
-    });
-  }
+  // Демоформа: имитация без отправки, хранения или вывода введённых данных.
+  const demoSubmit = document.getElementById("demoSubmit");
+  if (demoSubmit) demoSubmit.addEventListener("click", () => {
+    document.getElementById("demoStatus").textContent = "Демонстрационный режим: данные не отправлены.";
+    document.querySelectorAll("#contact-form input, #contact-form textarea").forEach(field => { field.value = ""; });
+  });
 
   // добавим простой эффект: при скролле — хедер получает тень
   const header = document.getElementById('header');
