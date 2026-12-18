@@ -56,6 +56,10 @@
 
 ---
 
+## Сторонние зависимости
+
+- Font Awesome Free 6.4.0 (Fonticons, Inc.), подключается через CDN. Условия для иконок, шрифтов и кода указаны в [LICENSE.txt](https://github.com/FortAwesome/Font-Awesome/blob/6.4.0/LICENSE.txt). Атрибуция поставщика сохранена; сторонние фотографии не используются.
+
 ## 📤 Хостинг
 
 Сайт размещён на **GitHub Pages**  
